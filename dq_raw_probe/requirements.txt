@@ -1,0 +1,8 @@
+pandas
+duckdb
+pyarrow
+openpyxl
+requests
+tqdm
+py7zr
+lxml

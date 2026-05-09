@@ -1,0 +1,14 @@
+source,url,format,local_sample,size_bytes,row_count,notes
+nyc_tlc_yellow_tripdata,local yellow_tripdata_2026-01.parquet,"parquet,csv",data/nyc_tlc/yellow_tripdata_2026_01_sample_1000.parquet,33080,1000,Also wrote data/nyc_tlc/yellow_tripdata_2026_01_sample_1000.csv; local full file not redownloaded.
+gdelt_gkgcounts,http://data.gdeltproject.org/gkg/20260506.gkgcounts.csv.zip,"zip,tsv",data/gdelt/gdelt_gkgcounts_20260506_sample_1000.tsv,687663,1000,Kept compressed ZIP to test compressed structured ingestion.
+uci_online_retail,https://archive.ics.uci.edu/static/public/352/online+retail.zip,"xlsx,csv",data/uci_online_retail/online_retail_sample_1000.xlsx,52747,1000,Also wrote data/uci_online_retail/online_retail_sample_1000.csv; removed full ZIP/XLSX after sampling.
+uci_gas_sensor_drift,https://archive.ics.uci.edu/static/public/224/gas+sensor+array+drift+dataset.zip,"zip,dat,text",data/uci_gas_sensor/gas_sensor_first_dat_sample_1000.txt,752726,445,Sampled first DAT member: Dataset/batch1.dat; removed full ZIP after sampling.
+intel_lab_sensor,https://db.csail.mit.edu/labdata/data.txt.gz,"txt.gz,txt",data/intel_lab/intel_lab_sample_1000.txt,63354,1000,Also downloaded lookup data/intel_lab/mote_locs.txt.
+noaa_ghcn_daily,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/VM000048900.dly,"fixed-width,dly,txt",data/noaa_ghcn/VM000048900_sample_200_lines.dly,54000,200,Selected station VM000048900; metadata files retained.
+sec_edgar,https://data.sec.gov/submissions/CIK0000320193.json,"api-json,idx",data/sec_edgar/CIK0000320193_submissions.json,164555,1000,Also wrote data/sec_edgar/master_20260508.idx; SEC UA is placeholder.
+openfda_drug_event,https://api.fda.gov/drug/event.json?limit=10,api-json,data/openfda_drug_event/drug_event_limit_10.json,612444,10,"Nested JSON with patient, drug, reaction and optional fields."
+gharchive,https://data.gharchive.org/2026-05-01-0.json.gz,"jsonl.gz,jsonl",data/gharchive/gharchive_2026_05_01_00_sample_1000.jsonl,903995,1000,Streamed first 1000 GitHub event JSON lines; no full GZ retained.
+wikimedia_pageviews,https://dumps.wikimedia.org/other/pageviews/2026/2026-05/pageviews-20260501-000000.gz,"txt.gz,txt",data/wikimedia_pageviews/pageviews_20260501_00_sample_1000.txt,25655,1000,Streamed first 1000 pageview rows; no full GZ retained.
+loghub_apache,https://zenodo.org/records/1147681/files/Apache.tar.gz?download=1,"tar.gz,log",data/loghub_apache/apache_sample_100.log,9718,100,Kept small tar.gz; sampled member Apache.log.
+stackexchange_xml,https://archive.org/download/stackexchange/webmasters.meta.stackexchange.com.7z,"7z,xml",data/stackexchange_xml/posts_sample.xml,65648,80,Kept small 7z; sample XML wrapped with root element for parsing.
+osm_overpass_hoankiem,https://overpass-api.de/api/interpreter,"api-json,geospatial",data/osm_overpass/hoankiem_osm_sample.json,6894107,40161,Query saved at data/osm_overpass/hoankiem_query.overpassql; no Geofabrik full download.

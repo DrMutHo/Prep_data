@@ -1,0 +1,306 @@
+
+=== FILE INVENTORY ===
+data/gdelt/20260506.gkgcounts.csv.zip | 3085.3 KB
+data/gdelt/gdelt_gkgcounts_20260506_sample_1000.tsv | 671.5 KB
+data/gharchive/gharchive_2026_05_01_00_sample_1000.jsonl | 882.8 KB
+data/intel_lab/intel_lab_sample_1000.txt | 61.9 KB
+data/intel_lab/mote_locs.txt | 0.5 KB
+data/loghub_apache/Apache.tar.gz | 256.7 KB
+data/loghub_apache/apache_sample_100.log | 9.5 KB
+data/noaa_ghcn/VM000048900.dly | 702.7 KB
+data/noaa_ghcn/VM000048900_sample_200_lines.dly | 52.7 KB
+data/noaa_ghcn/ghcnd-countries.txt | 3.6 KB
+data/noaa_ghcn/ghcnd-stations.txt | 11127.8 KB
+data/noaa_ghcn/readme.txt | 27.9 KB
+data/nyc_tlc/yellow_tripdata_2026_01_sample_1000.csv | 104.0 KB
+data/nyc_tlc/yellow_tripdata_2026_01_sample_1000.parquet | 32.3 KB
+data/openfda_drug_event/drug_event_limit_10.json | 598.1 KB
+data/osm_overpass/hoankiem_osm_sample.json | 6732.5 KB
+data/osm_overpass/hoankiem_query.overpassql | 0.2 KB
+data/sec_edgar/CIK0000320193_submissions.json | 160.7 KB
+data/sec_edgar/master_20260508.idx | 550.6 KB
+data/stackexchange_xml/posts_sample.xml | 64.1 KB
+data/stackexchange_xml/webmasters.meta.stackexchange.com.7z | 1826.6 KB
+data/uci_gas_sensor/gas_sensor_first_dat_sample_1000.txt | 735.1 KB
+data/uci_online_retail/online_retail_sample_1000.csv | 89.1 KB
+data/uci_online_retail/online_retail_sample_1000.xlsx | 51.5 KB
+data/wikimedia_pageviews/pageviews_20260501_00_sample_1000.txt | 25.1 KB
+
+=== TABULAR QUICK CHECK ===
+
+data/gdelt/gdelt_gkgcounts_20260506_sample_1000.tsv
+         0   ...                                                 14
+0      DATE  ...                                         SOURCEURLS
+1  20260506  ...  https://www.fox32chicago.com/news/chicago-sees...
+2  20260506  ...  https://finance-commerce.com/2026/05/immigrati...
+3  20260506  ...  https://speedwaymedia.com/2026/05/06/forte-rac...
+4  20260506  ...  https://www.wwnytv.com/2026/05/05/hatchery-exp...
+
+[5 rows x 15 columns]
+0     object
+1     object
+2     object
+3     object
+4     object
+5     object
+6     object
+7     object
+8     object
+9     object
+10    object
+11    object
+12    object
+13    object
+14    object
+dtype: object
+columns: 15
+
+data/nyc_tlc/yellow_tripdata_2026_01_sample_1000.csv
+   VendorID tpep_pickup_datetime  ... Airport_fee  cbd_congestion_fee
+0         2  2026-01-01 00:54:04  ...         0.0                0.00
+1         1  2026-01-01 00:34:04  ...         0.0                0.75
+2         1  2026-01-01 00:57:06  ...         0.0                0.75
+3         2  2026-01-01 00:15:22  ...         0.0                0.75
+4         2  2026-01-01 00:27:13  ...         0.0                0.75
+
+[5 rows x 20 columns]
+VendorID                   int64
+tpep_pickup_datetime      object
+tpep_dropoff_datetime     object
+passenger_count            int64
+trip_distance            float64
+RatecodeID                 int64
+store_and_fwd_flag        object
+PULocationID               int64
+DOLocationID               int64
+payment_type               int64
+fare_amount              float64
+extra                    float64
+mta_tax                  float64
+tip_amount               float64
+tolls_amount             float64
+improvement_surcharge    float64
+total_amount             float64
+congestion_surcharge     float64
+Airport_fee              float64
+cbd_congestion_fee       float64
+dtype: object
+columns: 20
+
+data/nyc_tlc/yellow_tripdata_2026_01_sample_1000.parquet
+              column_name column_type null   key default extra
+0                VendorID     INTEGER  YES  None    None  None
+1    tpep_pickup_datetime   TIMESTAMP  YES  None    None  None
+2   tpep_dropoff_datetime   TIMESTAMP  YES  None    None  None
+3         passenger_count      BIGINT  YES  None    None  None
+4           trip_distance      DOUBLE  YES  None    None  None
+5              RatecodeID      BIGINT  YES  None    None  None
+6      store_and_fwd_flag     VARCHAR  YES  None    None  None
+7            PULocationID     INTEGER  YES  None    None  None
+8            DOLocationID     INTEGER  YES  None    None  None
+9            payment_type      BIGINT  YES  None    None  None
+10            fare_amount      DOUBLE  YES  None    None  None
+11                  extra      DOUBLE  YES  None    None  None
+12                mta_tax      DOUBLE  YES  None    None  None
+13             tip_amount      DOUBLE  YES  None    None  None
+14           tolls_amount      DOUBLE  YES  None    None  None
+15  improvement_surcharge      DOUBLE  YES  None    None  None
+16           total_amount      DOUBLE  YES  None    None  None
+17   congestion_surcharge      DOUBLE  YES  None    None  None
+18            Airport_fee      DOUBLE  YES  None    None  None
+19     cbd_congestion_fee      DOUBLE  YES  None    None  None
+rows: 1000
+
+data/sec_edgar/master_20260508.idx
+['Description:           Daily Index of EDGAR Dissemination Feed', 'Last Data Received:    May 8, 2026', 'Comments:              webmaster@sec.gov', 'Anonymous FTP:         ftp://ftp.sec.gov/edgar/', ' ', 'CIK|Company Name|Form Type|Date Filed|File Name', '--------------------------------------------------------------------------------', '1000184|SAP SE|6-K|20260508|edgar/data/1000184/0001104659-26-057442.txt', '1000209|MEDALLION FINANCIAL CORP|DEFC14A|20260508|edgar/data/1000209/0001193125-26-215080.txt', '1000275|ROYAL BANK OF CANADA|424B2|20260508|edgar/data/1000275/0000950103-26-006975.txt']
+
+data/uci_online_retail/online_retail_sample_1000.csv
+   InvoiceNo StockCode  ... CustomerID         Country
+0     536365    85123A  ...    17850.0  United Kingdom
+1     536365     71053  ...    17850.0  United Kingdom
+2     536365    84406B  ...    17850.0  United Kingdom
+3     536365    84029G  ...    17850.0  United Kingdom
+4     536365    84029E  ...    17850.0  United Kingdom
+
+[5 rows x 8 columns]
+InvoiceNo        int64
+StockCode       object
+Description     object
+Quantity         int64
+InvoiceDate     object
+UnitPrice      float64
+CustomerID     float64
+Country         object
+dtype: object
+columns: 8
+
+data/uci_online_retail/online_retail_sample_1000.xlsx
+   InvoiceNo StockCode  ... CustomerID         Country
+0     536365    85123A  ...      17850  United Kingdom
+1     536365     71053  ...      17850  United Kingdom
+2     536365    84406B  ...      17850  United Kingdom
+3     536365    84029G  ...      17850  United Kingdom
+4     536365    84029E  ...      17850  United Kingdom
+
+[5 rows x 8 columns]
+InvoiceNo               int64
+StockCode              object
+Description            object
+Quantity                int64
+InvoiceDate    datetime64[ns]
+UnitPrice             float64
+CustomerID              int64
+Country                object
+dtype: object
+columns: 8
+
+=== JSON/JSONL QUICK CHECK ===
+
+data/gharchive/gharchive_2026_05_01_00_sample_1000.jsonl
+rows: 1000
+event types: {'PushEvent': 851, 'CreateEvent': 52, 'PullRequestEvent': 22, 'DeleteEvent': 20, 'IssuesEvent': 16, 'WatchEvent': 11, 'PullRequestReviewCommentEvent': 8, 'PullRequestReviewEvent': 7, 'IssueCommentEvent': 6, 'ForkEvent': 4}
+first keys: ['id', 'type', 'actor', 'repo', 'payload', 'public', 'created_at']
+nested keys: ['id', 'type', 'actor', 'actor.id', 'actor.login', 'actor.display_login', 'actor.gravatar_id', 'actor.url', 'actor.avatar_url', 'repo', 'repo.id', 'repo.name', 'repo.url', 'payload', 'payload.repository_id', 'payload.push_id', 'payload.ref', 'payload.head', 'payload.before', 'public', 'created_at']
+
+data/openfda_drug_event/drug_event_limit_10.json
+type: dict
+top keys: ['meta', 'results']
+results rows: 10
+first result keys: ['safetyreportid', 'transmissiondateformat', 'transmissiondate', 'serious', 'seriousnessdeath', 'receivedateformat', 'receivedate', 'receiptdateformat', 'receiptdate', 'fulfillexpeditecriteria', 'companynumb', 'primarysource', 'sender', 'receiver', 'patient']
+nested keys: ['safetyreportid', 'transmissiondateformat', 'transmissiondate', 'serious', 'seriousnessdeath', 'receivedateformat', 'receivedate', 'receiptdateformat', 'receiptdate', 'fulfillexpeditecriteria', 'companynumb', 'primarysource', 'primarysource.reportercountry', 'primarysource.qualification', 'sender', 'sender.senderorganization', 'receiver', 'patient', 'patient.patientonsetage', 'patient.patientonsetageunit', 'patient.patientsex', 'patient.patientdeath', 'patient.patientdeath.patientdeathdateformat', 'patient.patientdeath.patientdeathdate', 'patient.reaction', 'patient.reaction[].reactionmeddrapt', 'patient.drug', 'patient.drug[].drugcharacterization', 'patient.drug[].medicinalproduct', 'patient.drug[].drugauthorizationnumb']
+
+data/osm_overpass/hoankiem_osm_sample.json
+type: dict
+top keys: ['version', 'generator', 'osm3s', 'elements']
+elements rows: 40161
+first element keys: ['type', 'id', 'lat', 'lon', 'tags']
+nested keys: ['type', 'id', 'lat', 'lon', 'tags', 'tags.addr:housenumber', 'tags.amenity', 'tags.name', 'tags.religion']
+
+data/sec_edgar/CIK0000320193_submissions.json
+type: dict
+top keys: ['cik', 'entityType', 'sic', 'sicDescription', 'ownerOrg', 'insiderTransactionForOwnerExists', 'insiderTransactionForIssuerExists', 'name', 'tickers', 'exchanges', 'ein', 'lei', 'description', 'website', 'investorWebsite', 'category', 'fiscalYearEnd', 'stateOfIncorporation', 'stateOfIncorporationDescription', 'addresses']
+recent filing keys: ['accessionNumber', 'filingDate', 'reportDate', 'acceptanceDateTime', 'act', 'form', 'fileNumber', 'filmNumber', 'items', 'core_type', 'size', 'isXBRL', 'isInlineXBRL', 'isXBRLNumeric', 'primaryDocument', 'primaryDocDescription']
+recent forms sample: ['4', '144', '144', '10-Q', '8-K', 'SCHEDULE 13G', '4', '144', '8-K', '4']
+
+=== TEXT/LOG/FIXED-WIDTH QUICK CHECK ===
+
+data/intel_lab/intel_lab_sample_1000.txt
+rows: 1000
+first lines:
+2004-03-31 03:38:15.757551 2 1 122.153 -3.91901 11.04 2.03397
+2004-02-28 00:59:16.02785 3 1 19.9884 37.0933 45.08 2.69964
+2004-02-28 01:03:16.33393 11 1 19.3024 38.4629 45.08 2.68742
+2004-02-28 01:06:16.013453 17 1 19.1652 38.8039 45.08 2.68742
+2004-02-28 01:06:46.778088 18 1 19.175 38.8379 45.08 2.69964
+field-count distribution: {8: 1000}
+
+data/intel_lab/mote_locs.txt
+rows: 54
+first lines:
+1 21.5 23
+2 24.5 20
+3 19.5 19
+4 22.5 15
+5 24.5 12
+field-count distribution: {3: 54}
+
+data/loghub_apache/apache_sample_100.log
+rows: 100
+first lines:
+[Thu Jun 09 06:07:04 2005] [notice] LDAP: Built with OpenLDAP LDAP SDK
+[Thu Jun 09 06:07:04 2005] [notice] LDAP: SSL support unavailable
+[Thu Jun 09 06:07:04 2005] [notice] suEXEC mechanism enabled (wrapper: /usr/sbin/suexec)
+[Thu Jun 09 06:07:05 2005] [notice] Digest: generating secret for digest authentication ...
+[Thu Jun 09 06:07:05 2005] [notice] Digest: done
+field-count distribution: {13: 37, 14: 37, 9: 11, 10: 6, 11: 4, 12: 2, 8: 2, 20: 1}
+
+data/noaa_ghcn/VM000048900.dly
+rows: 2665
+first lines:
+VM000048900195101TMAX-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     328  I-9999   -9999   -9999   -9999   -9999     300  I-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     322  I-99
+VM000048900195101TMIN-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     222  I-9999     211  I-9999   -9999   -9999   -9999   -9999     172  I-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -99
+VM000048900195101TAVG-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     277H S-9999     251H S-9999   -9999   -9999   -9999   -9999     238H S-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     253H S-99
+VM000048900195102TMAX-9999   -9999   -9999   -9999   -9999   -9999     328  I-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -99
+VM000048900195102TMIN-9999   -9999   -9999   -9999   -9999   -9999     200  I-9999   -9999   -9999   -9999     222  I-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -99
+field-count distribution: {63: 146, 61: 110, 59: 62, 53: 40, 44: 37, 55: 35, 57: 33, 46: 30, 31: 28, 32: 28}
+
+data/noaa_ghcn/VM000048900_sample_200_lines.dly
+rows: 200
+first lines:
+VM000048900195101TMAX-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     328  I-9999   -9999   -9999   -9999   -9999     300  I-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     322  I-99
+VM000048900195101TMIN-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     222  I-9999     211  I-9999   -9999   -9999   -9999   -9999     172  I-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -99
+VM000048900195101TAVG-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     277H S-9999     251H S-9999   -9999   -9999   -9999   -9999     238H S-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999     253H S-99
+VM000048900195102TMAX-9999   -9999   -9999   -9999   -9999   -9999     328  I-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -99
+VM000048900195102TMIN-9999   -9999   -9999   -9999   -9999   -9999     200  I-9999   -9999   -9999   -9999     222  I-9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -9999   -99
+field-count distribution: {31: 18, 32: 14, 53: 14, 33: 13, 51: 12, 34: 10, 46: 10, 35: 8, 48: 8, 44: 7}
+
+data/noaa_ghcn/ghcnd-countries.txt
+rows: 219
+first lines:
+AC Antigua and Barbuda 
+AE United Arab Emirates 
+AF Afghanistan
+AG Algeria 
+AJ Azerbaijan 
+field-count distribution: {2: 146, 3: 34, 4: 18, 5: 14, 6: 3, 7: 3, 10: 1}
+
+data/noaa_ghcn/ghcnd-stations.txt
+rows: 132499
+first lines:
+ACW00011604  17.1167  -61.7833   10.1    ST JOHNS COOLIDGE FLD                       
+ACW00011647  17.1333  -61.7833   19.2    ST JOHNS                                    
+AE000041196  25.3330   55.5170   34.0    SHARJAH INTER. AIRP            GSN     41196
+AEM00041194  25.2550   55.3640   10.4    DUBAI INTL                             41194
+AEM00041217  24.4330   54.6510   26.8    ABU DHABI INTL                         41217
+field-count distribution: {6: 451, 5: 309, 7: 149, 8: 63, 9: 21, 10: 6, 11: 1}
+
+data/noaa_ghcn/readme.txt
+rows: 633
+first lines:
+README FILE FOR DAILY GLOBAL HISTORICAL CLIMATOLOGY NETWORK (GHCN-DAILY) 
+Version 3.34
+
+--------------------------------------------------------------------------------
+How to cite:
+field-count distribution: {3: 73, 9: 63, 1: 54, 10: 53, 8: 45, 4: 44, 11: 39, 6: 36, 7: 29, 5: 28}
+
+data/uci_gas_sensor/gas_sensor_first_dat_sample_1000.txt
+rows: 445
+first lines:
+1 1:15596.162100 2:1.868245 3:2.371604 4:2.803678 5:7.512213 6:-2.739388 7:-3.344671 8:-4.847512 9:15326.691400 10:1.768526 11:2.269085 12:2.713374 13:6.915721 14:-2.488324 15:-3.082212 16:-5.056975 17:2789.383100 18:2.754759 19:0.430440 20
+1 1:26402.070400 2:2.532401 3:5.411209 4:6.509906 5:7.658469 6:-4.722217 7:-5.817651 8:-7.518333 9:23855.781200 10:2.164706 11:4.901063 12:5.971392 13:6.978131 14:-4.199424 15:-5.221090 16:-7.604863 17:3882.905700 18:3.155054 19:0.802987 20
+1 1:42103.582000 2:3.454189 3:8.198175 4:10.508439 5:11.611003 6:-7.668313 7:-9.478675 8:-12.230939 9:37562.300800 10:2.840403 11:7.386357 12:9.511703 13:12.129657 14:-6.689464 15:-8.184333 16:-10.196169 17:5476.389800 18:3.929721 19:1.1321
+1 1:42825.988300 2:3.451192 3:12.113940 4:16.266853 5:39.910056 6:-7.849409 7:-9.689894 8:-11.921704 9:38379.066400 10:2.851173 11:10.840889 12:14.566782 13:39.100492 14:-6.878915 15:-8.470092 16:-10.739835 17:5670.714400 18:3.994661 19:1.5
+1 1:58151.175700 2:4.194839 3:11.455096 4:15.715298 5:17.654915 6:-11.083364 7:-13.580692 8:-16.407848 9:51975.589900 10:3.480866 11:10.409176 12:14.379885 13:15.387529 14:-9.543570 15:-11.707853 16:-14.370753 17:7483.365600 18:5.074172 19:
+field-count distribution: {129: 445}
+
+data/wikimedia_pageviews/pageviews_20260501_00_sample_1000.txt
+rows: 1000
+first lines:
+"" - 15992 0
+"" Category:Confirmed_users/tr 1 0
+"" Category:Drafts/ar 1 0
+"" Category:Functions_with_only_code_implementations 1 0
+"" Category:Glossary/sd 1 0
+field-count distribution: {4: 1000}
+
+=== XML QUICK CHECK ===
+
+data/stackexchange_xml/posts_sample.xml
+sample row attrs: [{'Id': '2', 'PostTypeId': '1', 'CreationDate': '2010-07-08T19:36:12.900', 'Score': '8', 'ViewCount': '53', 'Body': "<p>Because I've been doing a lot of that.</p>\n", 'OwnerUserId': '15', 'LastActivityDate': '2010-07-08T23:03:29.540', 'Title': 'When seeding questions, should you ask questions you already know the answer to?', 'Tags': '|discussion|', 'AnswerCount': '3', 'CommentCount': '0'}, {'Id': '3', 'PostTypeId': '1', 'AcceptedAnswerId': '8', 'CreationDate': '2010-07-08T19:39:30.537', 'Score': '8', 'ViewCount': '73', 'Body': '<p>Looking at this question:</p>\n\n<blockquote>\n  <p><a href="https://webmasters.stackexchange.com/questions/11/how-do-you-avoid-xss-vulnerabilities-in-asp-net-mvc">How do you avoid XSS vulnerabilities in ASP.Net (MVC)?</a></p>\n</blockquote>\n\n<p>I would have said that the question was better asked on StackOverflow rather than on Pro Webmasters - it\'s not very Web Mastery, and is more programming orientated? I had a quick look through the sample questions in the commissioning, and didn\'t find many like that.</p>\n', 'OwnerUserId': '60', 'LastEditorUserId': '-1', 'LastEditDate': '2017-04-13T12:33:24.843', 'LastActivityDate': '2010-07-09T07:37:01.090', 'Title': 'ASP.NET MVC specific question - Should this be on StackOverflow?'}, {'Id': '4', 'PostTypeId': '2', 'ParentId': '2', 'CreationDate': '2010-07-08T19:40:51.343', 'Score': '3', 'Body': "<p>I was under the impression that was fine, I'd recommend leaving it a while before answering though just for the look of it.</p>\n", 'OwnerUserId': '60', 'LastActivityDate': '2010-07-08T19:40:51.343', 'CommentCount': '1', 'ContentLicense': 'CC BY-SA 2.5'}, {'Id': '5', 'PostTypeId': '1', 'AcceptedAnswerId': '31', 'CreationDate': '2010-07-08T19:45:24.343', 'Score': '6', 'ViewCount': '49', 'Body': '<p>We\'ve got "Vote to Close: Belongs on Meta", shouldn\'t we also have:</p>\n\n<p>Vote to Close:</p>\n\n<ul>\n<li>Belongs on StackOverflow</li>\n<li>Belongs on ServerFault</li>\n</ul>\n\n<p>Because of the potential crossover, don\'t we risk muddling the communities?</p>\n', 'OwnerUserId': '60', 'LastActivityDate': '2010-07-09T09:22:12.303', 'Title': 'Vote to close: Belongs on ...', 'Tags': '|feature-request|', 'AnswerCount': '3'}, {'Id': '6', 'PostTypeId': '1', 'CreationDate': '2010-07-08T19:51:26.607', 'Score': '2', 'ViewCount': '54', 'Body': '<p>In the error page: \n<a href="https://webmasters.meta.stackexchange.com/error?aspxerrorpath=/">https://webmasters.meta.stackexchange.com/error?aspxerrorpath=/</a></p>\n\n<p>Both meta links (in the body and in the bottom) are referring to this url: <code>http://meta.prowebmasters.stackexchange.com</code> </p>\n\n<p>Edit: now the link in the body points to: <a href="http://http//meta.webmasters.stackexchange.com" rel="nofollow noreferrer">http://http//meta.webmasters.stackexchange.com</a></p>\n', 'OwnerUserId': '29', 'LastEditorUserId': '-1', 'LastEditDate': '2017-03-16T15:43:48.887', 'LastActivityDate': '2010-07-08T20:22:02.573', 'Title': 'meta urls on the error page leading to a non-exist page', 'Tags': '|bug|status-completed|'}]
+
+=== MANIFEST SUMMARY ===
+sources: 13
+nyc_tlc_yellow_tripdata | rows=1000 | size=33080 | data/nyc_tlc/yellow_tripdata_2026_01_sample_1000.parquet
+gdelt_gkgcounts | rows=1000 | size=687663 | data/gdelt/gdelt_gkgcounts_20260506_sample_1000.tsv
+uci_online_retail | rows=1000 | size=52747 | data/uci_online_retail/online_retail_sample_1000.xlsx
+uci_gas_sensor_drift | rows=445 | size=752726 | data/uci_gas_sensor/gas_sensor_first_dat_sample_1000.txt
+intel_lab_sensor | rows=1000 | size=63354 | data/intel_lab/intel_lab_sample_1000.txt
+noaa_ghcn_daily | rows=200 | size=54000 | data/noaa_ghcn/VM000048900_sample_200_lines.dly
+sec_edgar | rows=1000 | size=164555 | data/sec_edgar/CIK0000320193_submissions.json
+openfda_drug_event | rows=10 | size=612444 | data/openfda_drug_event/drug_event_limit_10.json
+gharchive | rows=1000 | size=903995 | data/gharchive/gharchive_2026_05_01_00_sample_1000.jsonl
+wikimedia_pageviews | rows=1000 | size=25655 | data/wikimedia_pageviews/pageviews_20260501_00_sample_1000.txt
+loghub_apache | rows=100 | size=9718 | data/loghub_apache/apache_sample_100.log
+stackexchange_xml | rows=80 | size=65648 | data/stackexchange_xml/posts_sample.xml
+osm_overpass_hoankiem | rows=40161 | size=6894107 | data/osm_overpass/hoankiem_osm_sample.json

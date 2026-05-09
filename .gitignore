@@ -1,0 +1,38 @@
+# macOS / editor noise
+.DS_Store
+*.swp
+*.swo
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+dq_raw_probe/.venv/
+dq_raw_probe/.pycache/
+
+# Local secrets and env files
+.env
+.env.*
+
+# Interrupted downloads / temporary files
+*.part
+*.tmp
+*.temp
+
+# Large local raw/exported files kept outside the probe workspace.
+# The repository keeps the small dq_raw_probe/data samples instead.
+/yellow_tripdata_2026-01.parquet
+/yellow_tripdata_2026-01.csv
+/*_tripdata_*.parquet
+/*_tripdata_*.csv
+
+# Optional local MinIO/runtime state if created later
+minio/
+minio-data/
+data_lake/
+warehouse/
