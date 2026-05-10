@@ -6,3 +6,5 @@ requests
 tqdm
 py7zr
 lxml
+fastavro
+xlrd
